@@ -1,6 +1,7 @@
 # Belajar Brainfuck
 
 Repositori catatan dan latihan belajar bahasa pemrograman **Brainfuck**.
+https://gist.github.com/roachhd/dce54bec8ba55fb17d3a
 
 ## Apa itu Brainfuck?
 
